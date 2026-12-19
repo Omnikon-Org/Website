@@ -59,11 +59,11 @@
 <main id="main-content" class="flex-grow pt-24 pb-20 max-w-container-max mx-auto w-full px-4 sm:px-gutter space-y-24 md:space-y-32 relative">
 
  <!-- 1. HERO -->
- <section id="hero-section" class="relative pt-8 md:pt-14 pb-4">
+ <section id="hero-section" class="relative pt-8 md:pt-14 pb-4 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
     <!-- Single soft radial red glow behind hero only -->
     <div aria-hidden="true" class="pointer-events-none absolute -top-24 -left-24 w-[480px] h-[480px] rounded-full bg-[#DC2626]/10 blur-[120px]"></div>
 
-    <div class="relative z-10 max-w-3xl space-y-6 reveal-hero">
+    <div class="relative z-10 lg:col-span-7 space-y-6 reveal-hero">
       <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-[1.08] text-[#FAFAFA]">
         We design and build custom software, web apps and AI tools for growing businesses.
       </h1>
@@ -77,6 +77,73 @@
         <a href="/work" class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 border border-white/15 hover:border-white/30 hover:bg-white/5 text-[#FAFAFA] font-label-mono text-sm rounded-md transition-colors">
           See our work
         </a>
+      </div>
+    </div>
+
+    <!-- Hero Right: Animated System Architecture Card -->
+    <div class="relative z-10 lg:col-span-5 hidden sm:block reveal-hero" style="animation-delay: 80ms;">
+      <style>
+        @keyframes omnikon-orbit-spin {
+          from { transform: rotate(0deg); }
+          to { transform: rotate(360deg); }
+        }
+        @keyframes omnikon-pulse-line {
+          0%, 100% { opacity: 0.35; }
+          50% { opacity: 0.9; }
+        }
+        .hero-ring-spin {
+          animation: omnikon-orbit-spin 28s linear infinite;
+        }
+        .hero-pulse-line {
+          animation: omnikon-pulse-line 3.2s ease-in-out infinite;
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .hero-ring-spin, .hero-pulse-line { animation: none !important; }
+        }
+      </style>
+      <div class="relative rounded-2xl bg-[#111111] border border-white/[0.08] p-6 overflow-hidden">
+        <div aria-hidden="true" class="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#DC2626]/70 to-transparent hero-pulse-line"></div>
+
+        <div class="flex items-center justify-between mb-6 pb-5 border-b border-white/[0.06]">
+          <div class="flex items-center gap-3">
+            <div class="relative w-12 h-12 flex items-center justify-center shrink-0">
+              <div aria-hidden="true" class="absolute inset-0 rounded-full border border-dashed border-[#DC2626]/40 hero-ring-spin"></div>
+              <img src="/omnikon-logo.jpg" alt="Omnikon Emblem" width="38" height="38" class="w-9 h-9 rounded-full object-cover relative z-10">
+            </div>
+            <div>
+              <div class="text-sm font-bold text-[#FAFAFA]">Omnikon Delivery Stack</div>
+              <div class="text-xs font-label-mono text-[#A1A1A1]">Production Software Pipeline</div>
+            </div>
+          </div>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#DC2626]/10 border border-[#DC2626]/30 text-[11px] font-label-mono text-[#FCA5A5]">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#DC2626]"></span>
+            Active
+          </span>
+        </div>
+
+        <div class="space-y-3">
+          <div class="flex items-center justify-between p-3.5 rounded-lg bg-[#0A0A0A] border border-white/[0.06] hover:border-white/15 transition-colors">
+            <div>
+              <div class="text-xs font-label-mono text-[#FAFAFA] font-semibold">01 / Web &amp; SaaS Apps</div>
+              <div class="text-[11px] text-[#A1A1A1] mt-0.5">Next.js, React, TypeScript, Prisma</div>
+            </div>
+            <span class="text-[11px] font-label-mono text-[#DC2626]">Full-Stack</span>
+          </div>
+          <div class="flex items-center justify-between p-3.5 rounded-lg bg-[#0A0A0A] border border-white/[0.06] hover:border-white/15 transition-colors">
+            <div>
+              <div class="text-xs font-label-mono text-[#FAFAFA] font-semibold">02 / Applied AI &amp; Automation</div>
+              <div class="text-[11px] text-[#A1A1A1] mt-0.5">LLM workflows, RAG, internal ops</div>
+            </div>
+            <span class="text-[11px] font-label-mono text-[#DC2626]">Workflows</span>
+          </div>
+          <div class="flex items-center justify-between p-3.5 rounded-lg bg-[#0A0A0A] border border-white/[0.06] hover:border-white/15 transition-colors">
+            <div>
+              <div class="text-xs font-label-mono text-[#FAFAFA] font-semibold">03 / Code Ownership &amp; Launch</div>
+              <div class="text-[11px] text-[#A1A1A1] mt-0.5">Clean repo, docs, staging &amp; support</div>
+            </div>
+            <span class="text-[11px] font-label-mono text-[#DC2626]">100% Yours</span>
+          </div>
+        </div>
       </div>
     </div>
  </section>
