@@ -44,9 +44,9 @@
 <meta name="robots" content="index, follow">
 <meta name="view-transition" content="same-origin">
 <script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
     {
       "@type": "ListItem",
       "position": 1,
@@ -59,7 +59,7 @@
       "name": "Community Achievements",
       "item": "https://omnikonhub.com/achievements.html"
     }
-  ]
+ ]
 }</script><meta property="og:image" content="https://www.omnikonhub.com/og/achievements.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -377,14 +377,14 @@
 
 
 </main>
-  
-  <button id="chatbot-toggle" class="fixed bottom-4 right-4 rounded-full shadow-lg bg-primary/20 backdrop-blur-md border border-primary p-3 hover:bg-primary/30 transition" aria-label="hub">
+ 
+ <button id="chatbot-toggle" class="fixed bottom-4 right-4 rounded-full shadow-lg bg-primary/20 backdrop-blur-md border border-primary p-3 hover:bg-primary/30 transition" aria-label="hub">
     <span class="material-symbols-outlined text-2xl text-primary">hub</span>
-  </button>
-  
-  <div id="chatbot-modal" class="hidden"></div>
-  
-  <script>
+ </button>
+ 
+ <div id="chatbot-modal" class="hidden"></div>
+ 
+ <script>
     window.env = {};
     (async function() {
       try {
@@ -399,25 +399,25 @@
         window.dispatchEvent(new CustomEvent('envLoaded'));
       }
     })();
-  </script>
-  
-  <script type="module" src="../../fetch_community_feed.js"></script>
-  <script type="module" src="../../chatbot.js"></script>
+ </script>
+ 
+ <script type="module" src="../../fetch_community_feed.js"></script>
+ <script type="module" src="../../chatbot.js"></script>
 
 <!-- @partial:footer -->
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const sections = document.querySelectorAll("section[id], footer[id]");
-  const navLinks = document.querySelectorAll("nav a");
+ const sections = document.querySelectorAll("section[id], footer[id]");
+ const navLinks = document.querySelectorAll("nav a");
 
-  const observerOptions = {
+ const observerOptions = {
     root: null,
     rootMargin: "0px",
     threshold: 0.5,
-  };
+ };
 
-  const setActiveLink = (id) => {
+ const setActiveLink = (id) => {
     navLinks.forEach(link => {
       const href = link.getAttribute("href");
       let isActive = false;
@@ -433,19 +433,19 @@ document.addEventListener("DOMContentLoaded", () => {
         link.classList.remove("text-primary", "border-b-2", "border-primary");
       }
     });
-  };
+ };
 
-  const observer = new IntersectionObserver((entries) => {
+ const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
         setActiveLink(entry.target.id);
       }
     });
-  }, observerOptions);
+ }, observerOptions);
 
-  sections.forEach(section => observer.observe(section));
+ sections.forEach(section => observer.observe(section));
 
-  navLinks.forEach(link => {
+ navLinks.forEach(link => {
     link.addEventListener("click", () => {
       const href = link.getAttribute("href");
       let id = href;
@@ -456,13 +456,13 @@ document.addEventListener("DOMContentLoaded", () => {
       else if (href === 'index.html' || href === './pages/index.html') id = 'home';
       setActiveLink(id);
     });
-  });
+ });
 
-  window.addEventListener("scroll", () => {
+ window.addEventListener("scroll", () => {
     if (window.scrollY < 50) {
       setActiveLink("home");
     }
-  });
+ });
 });
 </script>
 <script type="module" src="../../particles.js"></script>

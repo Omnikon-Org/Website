@@ -26,11 +26,11 @@
 <!-- @partial:nav -->
 
 <main id="main-content" class="flex-grow w-full max-w-container-max mx-auto px-4 sm:px-gutter pt-28 pb-20 space-y-14">
-  <nav class="text-sm text-[#A1A1A1]" aria-label="breadcrumb">
+ <nav class="text-sm text-[#A1A1A1]" aria-label="breadcrumb">
     <a href="/" class="hover:text-[#FAFAFA]">Home</a> &gt; <span class="text-[#FAFAFA]">Work</span>
-  </nav>
+ </nav>
 
-  <header class="border-b border-white/[0.08] pb-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
+ <header class="border-b border-white/[0.08] pb-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
     <div class="space-y-3 max-w-2xl">
       <h1 class="text-4xl sm:text-5xl font-bold tracking-tight">Selected Work &amp; Products</h1>
       <p class="text-base text-[#A1A1A1] leading-relaxed">
@@ -43,9 +43,9 @@
       <button type="button" data-filter="Client-ready product" class="filter-btn px-3.5 py-2 rounded-md text-xs font-label-mono bg-[#141414] border border-white/10 text-[#A1A1A1] hover:text-[#FAFAFA] cursor-pointer">Client-ready product</button>
       <button type="button" data-filter="Tool" class="filter-btn px-3.5 py-2 rounded-md text-xs font-label-mono bg-[#141414] border border-white/10 text-[#A1A1A1] hover:text-[#FAFAFA] cursor-pointer">Tool</button>
     </div>
-  </header>
+ </header>
 
-  <section aria-label="Featured Case Studies" class="space-y-6">
+ <section aria-label="Featured Case Studies" class="space-y-6">
     <h2 class="text-xl font-bold tracking-tight">Featured Case Studies</h2>
     <div id="case-studies-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
       <!-- IssueSwipe first card (static SSR fallback + hydrated by module) -->
@@ -67,26 +67,26 @@
         </div>
       </article>
     </div>
-  </section>
+ </section>
 
-  <section aria-label="All Repositories" class="space-y-6">
+ <section aria-label="All Repositories" class="space-y-6">
     <div class="flex items-center justify-between">
       <h2 class="text-xl font-bold tracking-tight">Open-Source Repositories</h2>
       <a href="https://github.com/orgs/Omnikon-Org/repositories" target="_blank" rel="noopener noreferrer" class="text-xs font-label-mono text-[#DC2626] hover:underline">View all on GitHub &rarr;</a>
     </div>
     <div id="repos-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
-  </section>
+ </section>
 </main>
 
 <script type="module">
-  import { FEATURED_CASE_STUDIES } from '../src/data/projects.js';
-  import githubSummary from '../github_summary.json';
+ import { FEATURED_CASE_STUDIES } from '../src/data/projects.js';
+ import githubSummary from '../github_summary.json';
 
-  const caseGrid = document.getElementById('case-studies-grid');
-  const reposGrid = document.getElementById('repos-grid');
-  const excluded = new Set(['website', 'certifier', 'hackboard', 'auris']);
+ const caseGrid = document.getElementById('case-studies-grid');
+ const reposGrid = document.getElementById('repos-grid');
+ const excluded = new Set(['website', 'certifier', 'hackboard', 'auris']);
 
-  function renderCaseStudies(filterTag) {
+ function renderCaseStudies(filterTag) {
     const items = FEATURED_CASE_STUDIES.filter(
       (p) => filterTag === 'All' || p.tags.includes(filterTag)
     );
@@ -118,9 +118,9 @@
       </article>`
       )
       .join('');
-  }
+ }
 
-  function renderRepos() {
+ function renderRepos() {
     const repos = (githubSummary?.repos || []).filter((r) => !excluded.has(r.name.toLowerCase()));
     if (!repos.length) {
       reposGrid.innerHTML = '<p class="text-sm text-[#A1A1A1]">Repositories are temporarily unavailable.</p>';
@@ -140,9 +140,9 @@
       </a>`
       )
       .join('');
-  }
+ }
 
-  document.querySelectorAll('.filter-btn').forEach((btn) => {
+ document.querySelectorAll('.filter-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
       document.querySelectorAll('.filter-btn').forEach((b) => {
         b.className = 'filter-btn px-3.5 py-2 rounded-md text-xs font-label-mono bg-[#141414] border border-white/10 text-[#A1A1A1] hover:text-[#FAFAFA] cursor-pointer';
@@ -150,10 +150,10 @@
       btn.className = 'filter-btn px-3.5 py-2 rounded-md text-xs font-label-mono bg-[#DC2626] text-white cursor-pointer';
       renderCaseStudies(btn.getAttribute('data-filter'));
     });
-  });
+ });
 
-  renderCaseStudies('All');
-  renderRepos();
+ renderCaseStudies('All');
+ renderRepos();
 </script>
 
 <!-- @partial:footer -->

@@ -46,9 +46,9 @@
 <meta name="robots" content="index, follow">
 <meta name="view-transition" content="same-origin">
 <script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
     {
       "@type": "ListItem",
       "position": 1,
@@ -61,7 +61,7 @@
       "name": "Contact Us",
       "item": "https://omnikonhub.com/contact.html"
     }
-  ]
+ ]
 }</script><meta property="og:image" content="https://www.omnikonhub.com/og/contact.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -92,8 +92,8 @@ Looking to build a custom web application, SaaS product, or AI automation workfl
 <form id="contact-form" class="space-y-6" onsubmit="handleContactSubmit(event)" novalidate>
 <!-- Honeypot field for spam protection -->
 <div class="hidden" aria-hidden="true">
-  <label for="company-website">Website</label>
-  <input type="text" id="company-website" name="website" tabindex="-1" autocomplete="off">
+ <label for="company-website">Website</label>
+ <input type="text" id="company-website" name="website" tabindex="-1" autocomplete="off">
 </div>
 
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
@@ -119,7 +119,7 @@ Looking to build a custom web application, SaaS product, or AI automation workfl
 </div>
 
 <div id="project-enquiry-fields" class="space-y-6 border border-white/10 bg-black/20 p-5 rounded-lg">
-  <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+ <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
     <div>
       <label class="block font-label-mono text-xs text-on-surface-variant mb-2 uppercase" for="project-type">Project Type</label>
       <select id="project-type" name="projectType" class="w-full bg-surface-container border border-surface-variant text-on-surface px-4 py-3 text-sm rounded-md focus:border-primary outline-none transition-colors cursor-pointer">
@@ -141,9 +141,9 @@ Looking to build a custom web application, SaaS product, or AI automation workfl
         <option value="Not sure">Not sure</option>
       </select>
     </div>
-  </div>
+ </div>
 
-  <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+ <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
     <div>
       <label class="block font-label-mono text-xs text-on-surface-variant mb-2 uppercase" for="timeline">Target Timeline</label>
       <select id="timeline" name="timeline" class="w-full bg-surface-container border border-surface-variant text-on-surface px-4 py-3 text-sm rounded-md focus:border-primary outline-none transition-colors cursor-pointer">
@@ -157,9 +157,9 @@ Looking to build a custom web application, SaaS product, or AI automation workfl
       <label class="block font-label-mono text-xs text-on-surface-variant mb-2 uppercase" for="company-name">Company / Organisation (Optional)</label>
       <input type="text" id="company-name" name="company" autocomplete="organization" placeholder="e.g. Acme Labs" class="w-full bg-surface-container border border-surface-variant text-on-surface px-4 py-3 text-sm rounded-md focus:border-primary outline-none transition-colors">
     </div>
-  </div>
+ </div>
 
-  <div>
+ <div>
     <label class="block font-label-mono text-xs text-on-surface-variant mb-2 uppercase" for="referral-source">How did you hear about us?</label>
     <select id="referral-source" name="source" class="w-full bg-surface-container border border-surface-variant text-on-surface px-4 py-3 text-sm rounded-md focus:border-primary outline-none transition-colors cursor-pointer">
       <option value="Search / Google">Search / Google</option>
@@ -169,7 +169,7 @@ Looking to build a custom web application, SaaS product, or AI automation workfl
       <option value="Event / Hackathon">Event / Hackathon</option>
       <option value="Other">Other</option>
     </select>
-  </div>
+ </div>
 </div>
 
 <div>
@@ -236,49 +236,49 @@ We review every project enquiry carefully and will get back to you shortly to sc
 // [TO PROVIDE: response time] — set when confirmed, otherwise keep clean fallback copy
 const RESPONSE_TIME_PROMISE = '';
 if (RESPONSE_TIME_PROMISE) {
-  const rw = document.getElementById('response-window-copy');
-  if (rw) rw.textContent = RESPONSE_TIME_PROMISE;
+ const rw = document.getElementById('response-window-copy');
+ if (rw) rw.textContent = RESPONSE_TIME_PROMISE;
 }
 
 function toggleProjectFields() {
-  const subject = document.getElementById('subject').value;
-  const fields = document.getElementById('project-enquiry-fields');
-  if (!fields) return;
-  fields.classList.toggle('hidden', subject !== 'project');
+ const subject = document.getElementById('subject').value;
+ const fields = document.getElementById('project-enquiry-fields');
+ if (!fields) return;
+ fields.classList.toggle('hidden', subject !== 'project');
 }
 
 async function handleContactSubmit(event) {
-  event.preventDefault();
-  const feedback = document.getElementById('form-feedback');
-  const submitBtn = document.getElementById('contact-submit-btn');
+ event.preventDefault();
+ const feedback = document.getElementById('form-feedback');
+ const submitBtn = document.getElementById('contact-submit-btn');
 
-  const name = document.getElementById('full-name').value.trim();
-  const email = document.getElementById('email-address').value.trim();
-  const subject = document.getElementById('subject').value;
-  const message = document.getElementById('message').value.trim();
-  const website = document.getElementById('company-website').value;
+ const name = document.getElementById('full-name').value.trim();
+ const email = document.getElementById('email-address').value.trim();
+ const subject = document.getElementById('subject').value;
+ const message = document.getElementById('message').value.trim();
+ const website = document.getElementById('company-website').value;
 
-  const showFeedback = (text, isError) => {
+ const showFeedback = (text, isError) => {
     feedback.textContent = text;
     feedback.className = isError
       ? 'text-sm p-4 rounded-md border border-red-500/40 bg-red-500/10 text-red-200'
       : 'text-sm p-4 rounded-md border border-emerald-500/40 bg-emerald-500/10 text-emerald-200';
-  };
+ };
 
-  if (name.length < 2) {
+ if (name.length < 2) {
     showFeedback('Please enter your full name.', true);
     return;
-  }
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+ }
+ if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     showFeedback('Please enter a valid email address.', true);
     return;
-  }
-  if (message.length < 10) {
+ }
+ if (message.length < 10) {
     showFeedback('Please share a brief message (at least 10 characters).', true);
     return;
-  }
+ }
 
-  const payload = {
+ const payload = {
     name,
     email,
     subject,
@@ -289,12 +289,12 @@ async function handleContactSubmit(event) {
     timeline: document.getElementById('timeline')?.value || '',
     company: document.getElementById('company-name')?.value.trim() || '',
     source: document.getElementById('referral-source')?.value || ''
-  };
+ };
 
-  submitBtn.disabled = true;
-  submitBtn.querySelector('span').textContent = 'Submitting...';
+ submitBtn.disabled = true;
+ submitBtn.querySelector('span').textContent = 'Submitting...';
 
-  try {
+ try {
     const res = await fetch('/api/contact', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -307,12 +307,12 @@ async function handleContactSubmit(event) {
     showFeedback('Your enquiry has been recorded. Thank you for reaching out to Omnikon.', false);
     document.getElementById('contact-form').reset();
     toggleProjectFields();
-  } catch (err) {
+ } catch (err) {
     showFeedback(err.message || 'Unable to submit enquiry. Please email contact@omnikonhub.com.', true);
-  } finally {
+ } finally {
     submitBtn.disabled = false;
     submitBtn.querySelector('span').textContent = 'Submit Enquiry';
-  }
+ }
 }
 </script>
 

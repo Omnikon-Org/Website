@@ -46,7 +46,7 @@
 <meta name="robots" content="index, follow">
 <meta name="view-transition" content="same-origin">
 <script type="application/ld+json">[
-  {
+ {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
@@ -63,12 +63,12 @@
         "item": "https://omnikonhub.com/about.html"
       }
     ]
-  },
-  {
+ },
+ {
     "@context": "https://schema.org",
     "@type": "AboutPage",
     "name": "About Us | Omnikon"
-  }
+ }
 ]</script><meta property="og:image" content="https://www.omnikonhub.com/og/about.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -120,8 +120,8 @@ Building in the open keeps our engineering standards sharp and transparent.
 
 <!-- Team Section (populated from src/data/team.js; stays hidden until TEAM_MEMBERS has entries) -->
 <section id="team-section" class="hidden space-y-6">
-  <h2 class="text-3xl font-bold text-[#FAFAFA]">Leadership &amp; Engineering Team</h2>
-  <div id="team-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+ <h2 class="text-3xl font-bold text-[#FAFAFA]">Leadership &amp; Engineering Team</h2>
+ <div id="team-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
 </section>
 
 <section class="border border-white/[0.08] bg-[#111111] rounded-xl p-8 text-center space-y-4">
@@ -141,9 +141,9 @@ See our work
 </main>
 
 <script type="module">
-  import { TEAM_MEMBERS } from '../src/data/team.js';
-  const validMembers = (TEAM_MEMBERS || []).filter((m) => m && m.name && m.role);
-  if (validMembers.length > 0) {
+ import { TEAM_MEMBERS } from '../src/data/team.js';
+ const validMembers = (TEAM_MEMBERS || []).filter((m) => m && m.name && m.role);
+ if (validMembers.length > 0) {
     const section = document.getElementById('team-section');
     const grid = document.getElementById('team-grid');
     section.classList.remove('hidden');
@@ -164,7 +164,7 @@ See our work
       </article>`
       )
       .join('');
-  }
+ }
 </script>
 
 <!-- @partial:footer -->
