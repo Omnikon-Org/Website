@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /pages/r.html
 
-Sitemap: https://omnikonhub.com/sitemap.xml
+Sitemap: https://www.omnikonhub.com/sitemap.xml
