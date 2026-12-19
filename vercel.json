@@ -8,6 +8,18 @@
     },
     { "source": "/index.html", "destination": "/", "permanent": true },
     { "source": "/pages/index.html", "destination": "/", "permanent": true },
+    { "source": "/projects", "destination": "/work", "permanent": true },
+    { "source": "/projects.html", "destination": "/work", "permanent": true },
+    { "source": "/achievements", "destination": "/community/achievements", "permanent": true },
+    { "source": "/achievements.html", "destination": "/community/achievements", "permanent": true },
+    { "source": "/ambassadors", "destination": "/community/ambassadors", "permanent": true },
+    { "source": "/ambassadors.html", "destination": "/community/ambassadors", "permanent": true },
+    { "source": "/leaderboard", "destination": "/community/leaderboard", "permanent": true },
+    { "source": "/leaderboard.html", "destination": "/community/leaderboard", "permanent": true },
+    { "source": "/guidelines", "destination": "/community/guidelines", "permanent": true },
+    { "source": "/guidelines.html", "destination": "/community/guidelines", "permanent": true },
+    { "source": "/codeOfConduct", "destination": "/community/codeOfConduct", "permanent": true },
+    { "source": "/codeOfConduct.html", "destination": "/community/codeOfConduct", "permanent": true },
     { "source": "/blog/:article.html", "destination": "/blog/:article", "permanent": true },
     { "source": "/pages/blog/:article.html", "destination": "/blog/:article", "permanent": true },
     { "source": "/pages/:page.html", "destination": "/:page", "permanent": true },
@@ -21,6 +33,14 @@
     {
       "source": "/",
       "destination": "/pages/index.html"
+    },
+    {
+      "source": "/work/:slug",
+      "destination": "/pages/work/:slug.html"
+    },
+    {
+      "source": "/community/:slug",
+      "destination": "/pages/community/:slug.html"
     },
     {
       "source": "/blog/:article",

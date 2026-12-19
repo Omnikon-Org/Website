@@ -6,18 +6,18 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon_io/favicon-32x32.png?v=1">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon_io/favicon-16x16.png?v=1">
 <link rel="manifest" href="/favicon_io/site.webmanifest?v=1">
-<link rel="stylesheet" href="../assets/tailwind.css">
+<link rel="stylesheet" href="../../assets/tailwind.css">
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
-<script type="module" src="../assets/tailwind-theme.js"></script>
-    <link rel="stylesheet" href="../assets/common-styles.css">
-    <link rel="stylesheet" href="../assets/hero-animation.css">
-    <script type="module" src="../assets/hero-animation.js"></script>
+<script type="module" src="../../assets/tailwind-theme.js"></script>
+    <link rel="stylesheet" href="../../assets/common-styles.css">
+    <link rel="stylesheet" href="../../assets/hero-animation.css">
+    <script type="module" src="../../assets/hero-animation.js"></script>
     
     
 
-<title>ambassadors | Omnikon</title>
+<title>leaderboard | Omnikon</title>
 
 <meta name="theme-color" content="#050505">
 
@@ -53,13 +53,13 @@
 <meta name="view-transition" content="same-origin">
 
 <meta name="description" content="Omnikon Community Page">
-<link rel="canonical" href="https://www.omnikonhub.com/ambassadors">
-<meta property="og:title" content="ambassadors | Omnikon">
+<link rel="canonical" href="https://www.omnikonhub.com/community/leaderboard">
+<meta property="og:title" content="leaderboard | Omnikon">
 <meta property="og:description" content="Omnikon Community Page">
-<meta property="og:url" content="https://www.omnikonhub.com/ambassadors">
+<meta property="og:url" content="https://www.omnikonhub.com/community/leaderboard">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ambassadors | Omnikon">
+<meta name="twitter:title" content="leaderboard | Omnikon">
 <meta name="twitter:description" content="Omnikon Community Page">
 <meta name="robots" content="index, follow">
 <meta name="view-transition" content="same-origin">
@@ -76,8 +76,8 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "ambassadors",
-      "item": "https://omnikonhub.com/ambassadors.html"
+      "name": "leaderboard",
+      "item": "https://omnikonhub.com/leaderboard.html"
     }
   ]
 }</script><meta property="og:image" content="https://www.omnikonhub.com/og/default.png">
@@ -89,33 +89,39 @@
 </head><body class="bg-background text-on-surface antialiased flex flex-col min-h-screen relative grid-bg overflow-x-hidden">
 
 <!-- @partial:nav -->
-<main id="main-content" class="pt-24 pb-section-gap max-w-container-max mx-auto px-margin-mobile md:px-gutter min-h-screen"><nav class="breadcrumbs-ui py-4 max-w-container-max mx-auto px-gutter text-sm text-on-surface-variant" aria-label="breadcrumb">
-<a href="/" class="hover:text-primary">Home</a> &gt; <span>ambassadors</span>
+<main id="main-content" class="pt-20 sm:pt-24 pb-section-gap max-w-container-max mx-auto px-3 sm:px-gutter min-h-screen"><nav class="breadcrumbs-ui py-4 max-w-container-max mx-auto px-gutter text-sm text-on-surface-variant" aria-label="breadcrumb">
+<a href="/" class="hover:text-primary">Home</a> &gt; <span>leaderboard</span>
 </nav>
 
-  <section class="flex flex-col items-center justify-center text-center mt-12 mb-24 relative z-10">
-    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-elevation border border-border/50 text-sm font-mono text-primary mb-6 animate-pulse-glow">
-      <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
-      &gt; Initializing Ambassador Network...
+  <div class="text-center mb-8 sm:mb-12">
+    <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-3 text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent">Global Leaderboard</h1>
+    <p class="text-on-surface-variant text-sm sm:text-base max-w-xl mx-auto">The top performing ambassadors across the nation. Top 3 ambassadors earn a special feature section on the Omnikon website!</p>
+  </div>
+  
+  <div class="glass-panel max-w-4xl mx-auto overflow-hidden rounded-xl">
+    <div class="overflow-x-auto">
+      <table class="w-full text-left border-collapse">
+        <thead class="bg-surface-elevation">
+          <tr class="border-b border-surface-variant">
+            <th class="px-3 sm:px-6 py-3 sm:py-4 font-mono text-xs text-on-surface-variant uppercase tracking-wider">Rank</th>
+            <th class="px-3 sm:px-6 py-3 sm:py-4 font-mono text-xs text-on-surface-variant uppercase tracking-wider">Ambassador</th>
+            <th class="px-3 sm:px-6 py-3 sm:py-4 font-mono text-xs text-on-surface-variant uppercase tracking-wider hidden md:table-cell">College</th>
+            <th class="px-3 sm:px-6 py-3 sm:py-4 font-mono text-xs text-on-surface-variant uppercase tracking-wider text-right">Verified Refs</th>
+          </tr>
+        </thead>
+        <tbody id="leaderboard-body" class="divide-y divide-surface-variant/50">
+          <tr><td colspan="4" class="py-8 text-center text-on-surface-variant font-mono">Loading rankings...</td></tr>
+        </tbody>
+      </table>
     </div>
-    <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6">
-      Represent Omnikon.<br>
-      <span class="text-white drop-shadow-[0_0_20px_rgba(255,49,49,1)]">Lead Your Campus.</span><br>
-      Create Impact.
-    </h1>
-    <p class="text-on-surface-variant text-lg md:text-xl max-w-2xl mx-auto mb-10">
-      Join the elite network of student leaders driving the open-source revolution across universities nationwide. Earn verified milestone certificates, leadership opportunities, and get featured on our national leaderboard.
-    </p>
-    <div class="flex flex-wrap items-center justify-center gap-4">
-      <a href="/leaderboard" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-surface-elevation border border-surface-variant hover:bg-surface-variant transition-colors">
-        View Leaderboard
-      </a>
-    </div>
-  </section>
+  </div>
+  <script type="module" src="../../assets/leaderboard.js"></script>
 
 </main>
 
-<script type="module" src="../particles.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+<script type="module" src="../../particles.js"></script>
 
   <script>
     window.env = {};
