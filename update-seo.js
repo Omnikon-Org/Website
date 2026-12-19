@@ -37,7 +37,6 @@ const footerHTML = [
 '      <h3 class="font-bold mb-4">Pages</h3>',
 '      <ul class="space-y-2">',
 '        <li><a href="index.html">Home</a></li>',
-'        <li><a href="javascript:void(0)" onclick="window.openHackathonWindow()">Hackathon</a></li>',
 '        <li><a href="projects.html">Projects</a></li>',
 '        <li><a href="blogs.html">Blog</a></li>',
 '      </ul>',
@@ -45,7 +44,6 @@ const footerHTML = [
 '    <div>',
 '      <h3 class="font-bold mb-4">Community</h3>',
 '      <ul class="space-y-2">',
-'        <li><a href="members.html">Members</a></li>',
 '        <li><a href="achievements.html">Community</a></li>',
 '        <li><a href="docs.html">Docs</a></li>',
 '        <li><a href="about.html">About</a></li>',
@@ -83,14 +81,11 @@ const getNavLinks = (isMobile) => {
     : "text-on-surface-variant hover:text-on-surface font-label-mono text-label-mono text-xs";
     
   const mClick = isMobile ? ' onclick="toggleMobileMenu()"' : '';
-  const hackathonClick = isMobile ? ' onclick="toggleMobileMenu(); window.openHackathonWindow();"' : ' onclick="window.openHackathonWindow();"';
   
   return [
     '<a class="' + baseClass + '" href="index.html"' + mClick + '>Home</a>',
     '<a class="' + baseClass + '" href="achievements.html"' + mClick + '>Achievements</a>',
     '<a class="' + baseClass + '" href="projects.html"' + mClick + '>Projects</a>',
-    '<a class="' + baseClass + '" href="members.html"' + mClick + '>Members</a>',
-    '<a class="' + baseClass + '" href="javascript:void(0)"' + hackathonClick + '>🏆 Hackathon</a>',
     '<a class="' + baseClass + '" href="blogs.html"' + mClick + '>Blog</a>'
   ].join('\n');
 };
