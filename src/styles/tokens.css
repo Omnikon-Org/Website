@@ -1,0 +1,29 @@
+:root {
+  /* Color Tokens */
+  --color-bg-canvas: #0A0A0A;
+  --color-bg-surface: #111111;
+  --color-bg-elevated: #141414;
+  --color-border-subtle: rgba(255, 255, 255, 0.08);
+  --color-border-hover: rgba(255, 255, 255, 0.18);
+
+  --color-text-primary: #FAFAFA;
+  --color-text-secondary: #A1A1A1;
+
+  --color-accent: #DC2626;
+  --color-accent-hover: #B91C1C;
+  --color-accent-tint: rgba(220, 38, 38, 0.12);
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+
+  /* Spacing */
+  --container-max: 1200px;
+  --section-py-desktop: 96px;
+  --section-py-mobile: 56px;
+}

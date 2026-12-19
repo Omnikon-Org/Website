@@ -29,8 +29,6 @@
 
 <title>Developer Blog | Omnikon</title>
 
-<meta name="keywords" content="Omnikon, Open Source, Hackathons, AI, Machine Learning, Programming, Student Developers, GitHub, Developer Community, Coding, Web Development, React, Next.js, TypeScript">
-
 <meta name="theme-color" content="#050505">
 
 <!-- Open Graph -->
@@ -65,10 +63,10 @@
 <meta name="view-transition" content="same-origin">
 
 <meta name="description" content="Read the latest technical articles, tutorials, and insights from the Omnikon blog.">
-<link rel="canonical" href="https://omnikonhub.com/blogs.html">
+<link rel="canonical" href="https://www.omnikonhub.com/blogs">
 <meta property="og:title" content="Developer Blog | Omnikon">
 <meta property="og:description" content="Read the latest technical articles, tutorials, and insights from the Omnikon blog.">
-<meta property="og:url" content="https://omnikonhub.com/blogs.html">
+<meta property="og:url" content="https://www.omnikonhub.com/blogs">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Developer Blog | Omnikon">
@@ -76,7 +74,7 @@
 <meta name="robots" content="index, follow">
 <meta name="view-transition" content="same-origin">
 <script type="application/ld+json">[
-  {
+ {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
@@ -93,62 +91,25 @@
         "item": "https://omnikonhub.com/blogs.html"
       }
     ]
-  },
-  {
+ },
+ {
     "@context": "https://schema.org",
     "@type": "Blog",
     "name": "Developer Blog | Omnikon"
-  }
-]</script></head><body class="text-on-surface antialiased min-h-screen flex flex-col selection:bg-primary selection:text-background grid-bg">
+ }
+]</script><meta property="og:image" content="https://www.omnikonhub.com/og/blogs.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Omnikon — Custom Software, Web Apps & AI Solutions">
+<meta name="twitter:image" content="https://www.omnikonhub.com/og/blogs.png">
+<meta name="twitter:image:alt" content="Omnikon — Custom Software, Web Apps & AI Solutions">
+</head><body class="text-on-surface antialiased min-h-screen flex flex-col selection:bg-primary selection:text-background grid-bg">
 
 
 
-<nav class="bg-[#050505]/80 backdrop-blur-md dark:bg-[#050505]/80 docked full-width top-0 border-b border-surface-variant/30 z-50 fixed w-full transition-all">
-<div class="flex justify-between items-center w-full px-gutter h-16 max-w-container-max mx-auto">
-<div class="flex items-center gap-1.5 sm:gap-2 h-full shrink-0">
-<img src="/public/LogoOmnikon.jpeg" alt="Omnikon Logo" class="h-8 w-8 sm:h-10 sm:w-10 mr-1 sm:mr-1.5 object-cover rounded-md">
-<span class="text-headline-md font-headline-md font-bold text-on-surface dark:text-on-surface text-base sm:text-xl">Omnikon</span>
-</div>
-<div id="desktop-nav" class="hidden md:flex items-center gap-8"><a class="text-on-surface-variant hover:text-on-surface font-label-mono text-label-mono text-xs" href="index.html">Home</a>
-<a class="text-on-surface-variant hover:text-on-surface font-label-mono text-label-mono text-xs" href="achievements.html">Achievements</a>
-<a class="text-on-surface-variant hover:text-on-surface font-label-mono text-label-mono text-xs" href="projects.html">Projects</a>
-<a class="text-on-surface-variant hover:text-on-surface font-label-mono text-label-mono text-xs" href="blogs.html">Blog</a></div>
-<a href="https://github.com/Omnikon-Org" target="_blank" rel="noopener noreferrer" class="hidden md:flex items-center gap-2 px-4 py-2 border border-surface-container hover:border-primary glow-hover text-on-surface font-label-mono text-xs transition-all duration-200 cursor-pointer" aria-label="Star on GitHub">
-<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-<span>Star on GitHub</span>
-</a>
-<button id="mobile-menu-toggle-btn" class="md:hidden text-on-surface p-1.5 sm:p-2 shrink-0 flex items-center justify-center cursor-pointer" onclick="toggleMobileMenu()" aria-label="menu">
-<span class="material-symbols-outlined" data-icon="menu">menu</span>
-</button>
-</div>
+<!-- @partial:nav -->
 
-<!-- Mobile Dropdown Menu -->
-<div id="mobile-menu" class="hidden absolute top-16 left-0 w-full bg-[#050505]/95 backdrop-blur-md border-b border-surface-variant/30 flex-col items-center py-8 space-y-6 md:hidden shadow-2xl max-h-[calc(100vh-4rem)] overflow-y-auto"><a class="text-on-surface-variant hover:text-primary font-label-mono text-lg transition-colors" href="index.html" onclick="toggleMobileMenu()">Home</a>
-<a class="text-on-surface-variant hover:text-primary font-label-mono text-lg transition-colors" href="achievements.html" onclick="toggleMobileMenu()">Achievements</a>
-<a class="text-on-surface-variant hover:text-primary font-label-mono text-lg transition-colors" href="projects.html" onclick="toggleMobileMenu()">Projects</a>
-<a class="text-on-surface-variant hover:text-primary font-label-mono text-lg transition-colors" href="blogs.html" onclick="toggleMobileMenu()">Blog</a><a href="https://github.com/Omnikon-Org" target="_blank" rel="noopener noreferrer" class="w-11/12 mt-4 flex items-center justify-center gap-2 px-4 py-3 border border-surface-container bg-surface/50 hover:border-primary glow-hover text-on-surface font-label-mono text-sm transition-all duration-200 cursor-pointer" onclick="toggleMobileMenu()" aria-label="Star on GitHub">
-<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-<span>Star on GitHub</span>
-</a></div>
-
-<script>
-    function toggleMobileMenu() {
-        const menu = document.getElementById('mobile-menu');
-        const icon = document.querySelector('#mobile-menu-toggle-btn [data-icon="menu"], #mobile-menu-toggle-btn .material-symbols-outlined');
-        if (menu.classList.contains('hidden')) {
-            menu.classList.remove('hidden');
-            menu.classList.add('flex');
-            if (icon) icon.textContent = 'close';
-        } else {
-            menu.classList.add('hidden');
-            menu.classList.remove('flex');
-            if (icon) icon.textContent = 'menu';
-        }
-    }
-</script>
-</nav>
-
-<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-gutter py-section-gap flex flex-col gap-10 pt-24"><nav class="breadcrumbs-ui py-4 max-w-container-max mx-auto px-gutter text-sm text-on-surface-variant" aria-label="breadcrumb"><a href="index.html" class="hover:text-primary">Home</a> &gt; <span>Developer Blog</span></nav>
+<main id="main-content" class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-gutter py-section-gap flex flex-col gap-10 pt-24"><nav class="breadcrumbs-ui py-4 max-w-container-max mx-auto px-gutter text-sm text-on-surface-variant" aria-label="breadcrumb"><a href="/" class="hover:text-primary">Home</a> &gt; <span>Developer Blog</span></nav>
 
 
     
@@ -157,22 +118,11 @@
         <div class="absolute -left-4 top-0 h-full w-[2px] bg-surface-variant"></div>
         <div class="absolute -left-4 top-0 h-8 w-[2px] bg-primary animate-pulse-glow"></div>
         <div class="space-y-4">
-            <div class="flex items-center gap-3">
-                <div class="h-2 w-2 rounded-full bg-primary animate-pulse-glow"></div>
-                <span class="text-primary font-code-sm text-code-sm uppercase tracking-widest opacity-80">SYS.BLOG.INIT</span>
-            </div>
-            <h1 class="text-display-lg font-display-lg text-on-surface font-bold terminal-cursor">Blogs &amp; Articles</h1>
+            <h1 class="text-display-lg font-display-lg text-on-surface font-bold">Blogs &amp; Articles</h1>
             <p class="font-body-base text-body-base text-on-surface-variant max-w-2xl">
-                Insights, tutorials, project updates, and developer stories from the Omnikon community.
+                Technical articles, engineering insights, and updates from Omnikon.
             </p>
         </div>
-        
-        
-        <button id="add-blog-btn" class="hidden bg-primary text-background font-label-mono text-label-mono px-6 py-3 hover:shadow-[0_0_15px_rgba(255,49,49,0.5)] transition-all items-center gap-2 border border-primary font-bold" aria-label="add
-            Add Blog">
-            <span class="material-symbols-outlined text-sm">add</span>
-            Add Blog
-        </button>
     </header>
 
     
@@ -236,15 +186,11 @@
     </section>
 
     
-    <section id="empty-state" class="hidden flex flex-col items-center justify-center py-20 text-center border border-dashed border-surface-variant p-10">
-        <span class="material-symbols-outlined text-primary text-5xl mb-4">post_add</span>
-        <h3 class="text-headline-md font-bold text-on-surface mb-2">No Articles Listed</h3>
-        <p class="text-on-surface-variant font-body-base text-sm max-w-sm mb-6">
-            Be the first to share knowledge with the Omnikon community.
+    <section id="empty-state" class="hidden flex-col items-center justify-center py-16 text-center border border-dashed border-white/15 rounded-xl p-10">
+        <h3 class="text-xl font-bold text-[#FAFAFA] mb-2">No matching articles</h3>
+        <p class="text-[#A1A1A1] text-sm max-w-sm">
+            Try clearing your search or selecting a different platform filter.
         </p>
-        <button onclick="openModal()" class="bg-primary text-background font-label-mono text-label-mono px-4 py-2 border border-primary hover:shadow-[0_0_12px_rgba(255,49,49,0.4)] transition-all" aria-label="Share an Article">
-            Share an Article
-        </button>
     </section>
 
     
@@ -257,7 +203,7 @@
                     <span class="text-on-surface-variant">Aug 24, 2026</span>
                 </div>
                 <h3 class="text-xl font-bold text-on-surface group-hover:text-primary transition-colors leading-snug">
-                    <a href="blog/getting-started-open-source.html">Getting Started with Open Source Development</a>
+                    <a href="/blog/getting-started-open-source">Getting Started with Open Source Development</a>
                 </h3>
                 <p class="text-xs text-on-surface-variant leading-relaxed line-clamp-3">
                     A comprehensive guide on contributing to open-source repositories, mastering Git workflows, and building a public engineering record.
@@ -265,7 +211,7 @@
             </div>
             <div class="pt-6 border-t border-surface-variant/30 mt-6 flex justify-between items-center text-xs font-label-mono">
                 <span class="text-on-surface font-semibold">Omnikon Core Team</span>
-                <a href="blog/getting-started-open-source.html" class="text-primary hover:underline flex items-center gap-1 font-bold">
+                <a href="/blog/getting-started-open-source" class="text-primary hover:underline flex items-center gap-1 font-bold">
                     Read Article <span class="material-symbols-outlined text-sm">arrow_forward</span>
                 </a>
             </div>
@@ -279,7 +225,7 @@
                     <span class="text-on-surface-variant">Aug 24, 2026</span>
                 </div>
                 <h3 class="text-xl font-bold text-on-surface group-hover:text-primary transition-colors leading-snug">
-                    <a href="blog/hackathon-guide-2026.html">The Ultimate Guide to Winning National Tech Hackathons</a>
+                    <a href="/blog/hackathon-guide-2026">The Ultimate Guide to Winning National Tech Hackathons</a>
                 </h3>
                 <p class="text-xs text-on-surface-variant leading-relaxed line-clamp-3">
                     Battle-tested hackathon tactics: team composition, rapid MVP scoping, pitch deck storytelling, and live demo execution.
@@ -287,7 +233,7 @@
             </div>
             <div class="pt-6 border-t border-surface-variant/30 mt-6 flex justify-between items-center text-xs font-label-mono">
                 <span class="text-on-surface font-semibold">Omnikon Core Team</span>
-                <a href="blog/hackathon-guide-2026.html" class="text-primary hover:underline flex items-center gap-1 font-bold">
+                <a href="/blog/hackathon-guide-2026" class="text-primary hover:underline flex items-center gap-1 font-bold">
                     Read Article <span class="material-symbols-outlined text-sm">arrow_forward</span>
                 </a>
             </div>
@@ -301,7 +247,7 @@
                     <span class="text-on-surface-variant">Aug 24, 2026</span>
                 </div>
                 <h3 class="text-xl font-bold text-on-surface group-hover:text-primary transition-colors leading-snug">
-                    <a href="blog/building-scalable-web-apps.html">Architecting Performant Web Apps with Vite &amp; Tailwind</a>
+                    <a href="/blog/building-scalable-web-apps">Architecting Performant Web Apps with Vite &amp; Tailwind</a>
                 </h3>
                 <p class="text-xs text-on-surface-variant leading-relaxed line-clamp-3">
                     A technical dive into bundle size reduction, native ES modules, layout stability (CLS), and achieving 95+ Core Web Vitals scores.
@@ -309,7 +255,7 @@
             </div>
             <div class="pt-6 border-t border-surface-variant/30 mt-6 flex justify-between items-center text-xs font-label-mono">
                 <span class="text-on-surface font-semibold">Omnikon Tech Team</span>
-                <a href="blog/building-scalable-web-apps.html" class="text-primary hover:underline flex items-center gap-1 font-bold">
+                <a href="/blog/building-scalable-web-apps" class="text-primary hover:underline flex items-center gap-1 font-bold">
                     Read Article <span class="material-symbols-outlined text-sm">arrow_forward</span>
                 </a>
             </div>
@@ -317,131 +263,7 @@
     </section>
 </main>
 
-
-<div id="add-modal" class="fixed inset-0 bg-background/80 backdrop-blur-md z-[100] hidden items-center justify-center p-4">
-    <div class="bg-surface border border-surface-variant w-full max-w-lg p-6 flex flex-col gap-6 relative shadow-[0_12px_40px_rgba(0,0,0,0.8)]">
-        
-        
-        <div class="flex justify-between items-center border-b border-surface-variant pb-4">
-            <span class="text-on-surface font-label-mono text-sm tracking-widest font-bold">ADD NEW ARTICLE</span>
-            <button onclick="closeModal()" class="text-on-surface-variant hover:text-primary transition-colors" aria-label="close">
-                <span class="material-symbols-outlined text-sm">close</span>
-            </button>
-        </div>
-
-        
-        <div id="modal-scrape-phase" class="flex flex-col gap-4">
-            <div class="space-y-2">
-                <label class="text-code-sm font-code-sm text-on-surface-variant block">ARTICLE URL</label>
-                <input id="input-url" type="url" placeholder="https://dev.to/username/my-awesome-article" class="w-full bg-surface-container-low border border-surface-variant p-3 text-on-surface text-sm outline-none focus:border-primary">
-            </div>
-            
-            <div class="space-y-2">
-                <label class="text-code-sm font-code-sm text-on-surface-variant block">ADMIN SECRET</label>
-                <input id="input-secret" type="password" placeholder="Enter admin key to authorize insert" class="w-full bg-surface-container-low border border-surface-variant p-3 text-on-surface text-sm outline-none focus:border-primary">
-            </div>
-
-            <button id="modal-btn-next" onclick="scrapeMetadata()" class="bg-primary text-background font-label-mono text-label-mono py-3 font-bold flex items-center justify-center gap-2 hover:shadow-[0_0_12px_rgba(255,49,49,0.4)] transition-all" aria-label="troubleshoot
-                Scrape Metadata">
-                <span class="material-symbols-outlined text-sm">troubleshoot</span>
-                Scrape Metadata
-            </button>
-        </div>
-
-        
-        <div id="modal-loading-phase" class="hidden flex flex-col items-center justify-center py-10 gap-4">
-            <div class="h-8 w-8 border-2 border-t-primary border-surface-variant rounded-full animate-spin"></div>
-            <p class="font-code-sm text-code-sm text-on-surface-variant">Parsing metadata server-side...</p>
-        </div>
-
-        
-        <div id="modal-preview-phase" class="hidden flex flex-col gap-4 max-h-[60vh] overflow-y-auto pr-1">
-            <div class="border border-surface-variant p-3 bg-surface-container-lowest text-xs text-primary font-code-sm flex items-center gap-2 mb-2">
-                <span class="material-symbols-outlined text-sm">info</span>
-                Please review extracted metadata before saving.
-            </div>
-
-            <div class="space-y-2">
-                <label class="text-code-sm font-code-sm text-on-surface-variant block">TITLE</label>
-                <input id="preview-title" type="text" class="w-full bg-surface-container-low border border-surface-variant p-2.5 text-on-surface text-sm outline-none focus:border-primary">
-            </div>
-
-            <div class="space-y-2">
-                <label class="text-code-sm font-code-sm text-on-surface-variant block">DESCRIPTION</label>
-                <textarea id="preview-desc" rows="3" class="w-full bg-surface-container-low border border-surface-variant p-2.5 text-on-surface text-sm outline-none focus:border-primary resize-none"></textarea>
-            </div>
-
-            <div class="grid grid-cols-2 gap-4">
-                <div class="space-y-2">
-                    <label class="text-code-sm font-code-sm text-on-surface-variant block">AUTHOR</label>
-                    <input id="preview-author" type="text" class="w-full bg-surface-container-low border border-surface-variant p-2.5 text-on-surface text-sm outline-none focus:border-primary">
-                </div>
-                <div class="space-y-2">
-                    <label class="text-code-sm font-code-sm text-on-surface-variant block">PLATFORM</label>
-                    <select id="preview-platform" class="w-full bg-surface-container-low border border-surface-variant p-2.5 text-on-surface text-sm outline-none focus:border-primary">
-                        <option value="Dev.to">Dev.to</option>
-                        <option value="Hashnode">Hashnode</option>
-                        <option value="Medium">Medium</option>
-                        <option value="Substack">Substack</option>
-                        <option value="GitHub Pages">GitHub Pages</option>
-                        <option value="Personal Blog">Personal Blog</option>
-                    </select>
-                </div>
-            </div>
-
-            <div class="space-y-2">
-                <label class="text-code-sm font-code-sm text-on-surface-variant block">FEATURED IMAGE URL</label>
-                <input id="preview-image" type="text" class="w-full bg-surface-container-low border border-surface-variant p-2.5 text-on-surface text-sm outline-none focus:border-primary">
-            </div>
-
-            <button id="modal-btn-save" onclick="saveBlog()" class="bg-primary text-background font-label-mono text-label-mono py-3 font-bold mt-2 hover:shadow-[0_0_15px_rgba(255,49,49,0.5)] transition-all" aria-label="Publish Article">
-                Publish Article
-            </button>
-        </div>
-
-        
-        <div id="modal-error" class="hidden text-xs text-error bg-error/10 border border-error/20 p-3 flex items-center gap-2">
-            <span class="material-symbols-outlined text-sm">warning</span>
-            <span id="modal-error-text">Failed to perform action</span>
-        </div>
-    </div>
-</div>
-
-
-<footer class="bg-background dark:bg-background border-t border-surface-variant relative z-10 py-12 mt-auto">
-  <div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-4 gap-8">
-    <div>
-      <h3 class="text-xl font-bold mb-4">Omnikon</h3>
-      <p class="text-on-surface-variant">Open Source Community for Developers.</p>
-    </div>
-    <div>
-      <h3 class="font-bold mb-4">Pages</h3>
-      <ul class="space-y-2">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="blogs.html">Blog</a></li>
-      </ul>
-    </div>
-    <div>
-      <h3 class="font-bold mb-4">Community</h3>
-      <ul class="space-y-2">
-        <li></li>
-        <li><a href="achievements.html">Community</a></li>
-        <li><a href="docs.html">Docs</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-    <div>
-      <h3 class="font-bold mb-4">Socials</h3>
-      <ul class="space-y-2">
-        <li><a href="https://github.com/Omnikon-Org" target="_blank">GitHub</a></li>
-        <li><a href="https://discord.gg/yWtjK2Tb8T" target="_blank">Discord</a></li>
-        <li><a href="#" target="_blank">LinkedIn</a></li>
-      </ul>
-    </div>
-  </div>
-</footer>
+<!-- @partial:footer -->
 
 
 <script>
@@ -465,7 +287,6 @@
 <script>
     let supabaseClient = null;
     let allBlogs = [];
-    let currentScrapedBlog = null;
 
     // Listen to Env Loaded Event to initialize Supabase
     window.addEventListener('envLoaded', () => {
@@ -619,138 +440,6 @@
         });
     }
 
-    // Modal Control
-    const modal = document.getElementById('add-modal');
-    
-    function openModal() {
-        modal.classList.remove('hidden');
-        modal.classList.add('flex');
-        document.getElementById('input-url').focus();
-    }
-
-    function closeModal() {
-        modal.classList.add('hidden');
-        modal.classList.remove('flex');
-        resetModal();
-    }
-
-    function resetModal() {
-        document.getElementById('modal-scrape-phase').classList.remove('hidden');
-        document.getElementById('modal-loading-phase').classList.add('hidden');
-        document.getElementById('modal-preview-phase').classList.add('hidden');
-        document.getElementById('modal-error').classList.add('hidden');
-        document.getElementById('input-url').value = '';
-        currentScrapedBlog = null;
-    }
-
-    // Trigger scraping server-side
-    async function scrapeMetadata() {
-        const url = document.getElementById('input-url').value.trim();
-
-        if (!url) {
-            showModalError('Please enter a valid URL');
-            return;
-        }
-
-        // The admin authorization key is validated server-side on publish
-        // (api/blog-insert.js). It is never stored in localStorage.
-
-        document.getElementById('modal-scrape-phase').classList.add('hidden');
-        document.getElementById('modal-loading-phase').classList.remove('hidden');
-        document.getElementById('modal-error').classList.add('hidden');
-
-        try {
-            const scrapeUrl = `/api/scrape?url=${encodeURIComponent(url)}`;
-            const response = await fetch(scrapeUrl);
-            const data = await response.json();
-
-            if (!response.ok) {
-                throw new Error(data.error || 'Metadata extraction failed');
-            }
-
-            currentScrapedBlog = data;
-            populatePreview(data);
-        } catch (e) {
-            console.warn('Scraping error:', e);
-            // On scraping failure, fallback to manual inputs
-            showModalError('Automatic metadata extraction failed. Please fill details manually.');
-            currentScrapedBlog = { url, title: '', description: '', image: '', author: '', platform: 'Personal Blog', published_at: new Date().toISOString() };
-            populatePreview(currentScrapedBlog);
-        }
-    }
-
-    function populatePreview(blog) {
-        document.getElementById('modal-loading-phase').classList.add('hidden');
-        document.getElementById('modal-preview-phase').classList.remove('hidden');
-
-        document.getElementById('preview-title').value = blog.title || '';
-        document.getElementById('preview-desc').value = blog.description || '';
-        document.getElementById('preview-author').value = blog.author || '';
-        document.getElementById('preview-platform').value = blog.platform || 'Personal Blog';
-        document.getElementById('preview-image').value = blog.image || '';
-    }
-
-    // Insert blog into Supabase
-    async function saveBlog() {
-        if (!supabaseClient) return;
-
-        const url = currentScrapedBlog.url;
-        const secret = document.getElementById('input-secret').value.trim();
-
-        if (!secret) {
-            showModalError('Admin authorization key is required.');
-            return;
-        }
-
-        const title = document.getElementById('preview-title').value.trim();
-        const description = document.getElementById('preview-desc').value.trim();
-        const author = document.getElementById('preview-author').value.trim();
-        const platform = document.getElementById('preview-platform').value;
-        const image = document.getElementById('preview-image').value.trim();
-
-        if (!title || !author) {
-            showModalError('Title and Author fields are required.');
-            return;
-        }
-
-        const payload = {
-            url,
-            title,
-            description,
-            author,
-            platform,
-            image,
-            published_at: currentScrapedBlog.published_at || new Date().toISOString()
-        };
-
-        try {
-            const response = await fetch('/api/blog-insert', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ secret, blog: payload })
-            });
-
-            const data = await response.json();
-            if (!response.ok) {
-                throw new Error(data.error || 'Failed to save the article to database.');
-            }
-
-            closeModal();
-            fetchBlogs();
-        } catch (e) {
-            showModalError(e.message || 'Failed to save the article to database.');
-        }
-    }
-
-    // Modal error reporting
-    function showModalError(msg) {
-        document.getElementById('modal-scrape-phase').classList.remove('hidden');
-        document.getElementById('modal-loading-phase').classList.add('hidden');
-        const errArea = document.getElementById('modal-error');
-        errArea.classList.remove('hidden');
-        document.getElementById('modal-error-text').textContent = msg;
-    }
-
     function showErrorState(msg) {
         document.getElementById('loading-state').innerHTML = `<p class="text-error font-code-sm text-code-sm flex items-center gap-2"><span class="material-symbols-outlined text-sm">error</span> ${msg}</p>`;
     }
@@ -783,42 +472,7 @@
     document.getElementById('search-input').addEventListener('input', renderBlogs);
     document.getElementById('platform-filter').addEventListener('change', renderBlogs);
     document.getElementById('date-sort').addEventListener('change', renderBlogs);
-    document.getElementById('add-blog-btn').addEventListener('click', openModal);
 
 </script>
 <script type="module" src="../particles.js"></script>
-<footer class="bg-background dark:bg-background border-t border-surface-variant relative z-10 py-12 mt-auto">
-  <div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-4 gap-8">
-    <div>
-      <h3 class="text-xl font-bold mb-4">Omnikon</h3>
-      <p class="text-on-surface-variant">Open Source Community for Developers.</p>
-    </div>
-    <div>
-      <h3 class="font-bold mb-4">Pages</h3>
-      <ul class="space-y-2">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="blogs.html">Blog</a></li>
-      </ul>
-    </div>
-    <div>
-      <h3 class="font-bold mb-4">Community</h3>
-      <ul class="space-y-2">
-        <li></li>
-        <li><a href="achievements.html">Community</a></li>
-        <li><a href="docs.html">Docs</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-    <div>
-      <h3 class="font-bold mb-4">Socials</h3>
-      <ul class="space-y-2">
-        <li><a href="https://github.com/Omnikon-Org" target="_blank">GitHub</a></li>
-        <li><a href="https://discord.gg/yWtjK2Tb8T" target="_blank">Discord</a></li>
-        <li><a href="#" target="_blank">LinkedIn</a></li>
-      </ul>
-    </div>
-  </div>
-</footer>
 </body></html>

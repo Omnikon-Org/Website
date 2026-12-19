@@ -1,0 +1,83 @@
+<a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:px-4 focus:py-2 focus:bg-[#DC2626] focus:text-white focus:font-medium focus:rounded-md">
+  Skip to main content
+</a>
+
+<nav id="site-nav" aria-label="Primary navigation" class="fixed top-0 left-0 right-0 w-full z-50 bg-[#0A0A0A]/80 backdrop-blur-md border-b border-white/[0.08] transition-all duration-200">
+  <div class="flex justify-between items-center w-full px-4 sm:px-gutter h-16 max-w-container-max mx-auto">
+    <a href="/" class="flex items-center gap-2.5 shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#DC2626] rounded-md">
+      <img src="/omnikon-logo.jpg" alt="Omnikon Logo" width="36" height="36" class="h-8 w-8 sm:h-9 sm:w-9 rounded-md object-cover">
+      <span class="font-headline-md font-bold text-[#FAFAFA] text-base sm:text-xl tracking-tight">Omnikon</span>
+    </a>
+
+    <div id="desktop-nav" class="hidden md:flex items-center gap-7">
+      <a data-nav-link href="/services" class="text-[#A1A1A1] hover:text-[#FAFAFA] font-label-mono text-xs transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#DC2626] rounded px-1 py-1">Services</a>
+      <a data-nav-link href="/work" class="text-[#A1A1A1] hover:text-[#FAFAFA] font-label-mono text-xs transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#DC2626] rounded px-1 py-1">Work</a>
+      <a data-nav-link href="/#process" class="text-[#A1A1A1] hover:text-[#FAFAFA] font-label-mono text-xs transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#DC2626] rounded px-1 py-1">Process</a>
+      <a data-nav-link href="/community/achievements" class="text-[#A1A1A1] hover:text-[#FAFAFA] font-label-mono text-xs transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#DC2626] rounded px-1 py-1">Open Source</a>
+      <a data-nav-link href="/contact" class="text-[#A1A1A1] hover:text-[#FAFAFA] font-label-mono text-xs transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#DC2626] rounded px-1 py-1">Contact</a>
+    </div>
+
+    <div class="flex items-center gap-3 shrink-0">
+      <a href="/contact" class="hidden md:inline-flex items-center justify-center px-4 py-2 bg-[#DC2626] hover:bg-[#b91c1c] text-white font-label-mono text-xs font-semibold rounded-md transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white">
+        Start a project
+      </a>
+      <button id="mobile-menu-toggle-btn" type="button" class="md:hidden text-[#FAFAFA] p-2 min-w-[44px] min-h-[44px] flex items-center justify-center rounded-md hover:bg-white/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#DC2626]" onclick="window.toggleMobileMenu && window.toggleMobileMenu()" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg id="mobile-menu-icon-open" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg id="mobile-menu-icon-close" class="w-6 h-6 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Sheet Menu -->
+  <div id="mobile-menu" class="hidden md:hidden fixed inset-x-0 top-16 bottom-0 h-[calc(100vh-4rem)] bg-[#0A0A0A]/98 backdrop-blur-lg border-t border-white/[0.08] flex-col justify-between px-6 py-6 overflow-y-auto z-50">
+    <div class="flex flex-col space-y-1">
+      <a data-nav-link href="/services" onclick="window.toggleMobileMenu()" class="min-h-[48px] flex items-center text-[#A1A1A1] hover:text-[#FAFAFA] font-label-mono text-base border-b border-white/[0.06]">Services</a>
+      <a data-nav-link href="/work" onclick="window.toggleMobileMenu()" class="min-h-[48px] flex items-center text-[#A1A1A1] hover:text-[#FAFAFA] font-label-mono text-base border-b border-white/[0.06]">Work</a>
+      <a data-nav-link href="/#process" onclick="window.toggleMobileMenu()" class="min-h-[48px] flex items-center text-[#A1A1A1] hover:text-[#FAFAFA] font-label-mono text-base border-b border-white/[0.06]">Process</a>
+      <a data-nav-link href="/community/achievements" onclick="window.toggleMobileMenu()" class="min-h-[48px] flex items-center text-[#A1A1A1] hover:text-[#FAFAFA] font-label-mono text-base border-b border-white/[0.06]">Open Source</a>
+      <a data-nav-link href="/contact" onclick="window.toggleMobileMenu()" class="min-h-[48px] flex items-center text-[#A1A1A1] hover:text-[#FAFAFA] font-label-mono text-base border-b border-white/[0.06]">Contact</a>
+    </div>
+    <div class="pt-6 pb-4">
+      <a href="/contact" onclick="window.toggleMobileMenu()" class="min-h-[48px] w-full flex items-center justify-center px-4 py-3 bg-[#DC2626] hover:bg-[#b91c1c] text-white font-label-mono text-sm font-semibold rounded-md transition-colors">
+        Start a project
+      </a>
+    </div>
+  </div>
+
+  <script>
+    window.toggleMobileMenu = function () {
+      var menu = document.getElementById('mobile-menu');
+      var btn = document.getElementById('mobile-menu-toggle-btn');
+      var openIcon = document.getElementById('mobile-menu-icon-open');
+      var closeIcon = document.getElementById('mobile-menu-icon-close');
+      if (!menu) return;
+      var isHidden = menu.classList.contains('hidden');
+      menu.classList.toggle('hidden', !isHidden);
+      menu.classList.toggle('flex', isHidden);
+      if (btn) btn.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+      if (openIcon) openIcon.classList.toggle('hidden', isHidden);
+      if (closeIcon) closeIcon.classList.toggle('hidden', !isHidden);
+    };
+    (function initNavState() {
+      var path = window.location.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/';
+      document.querySelectorAll('[data-nav-link]').forEach(function (link) {
+        var href = (link.getAttribute('href') || '').replace(/\.html$/, '');
+        var matches = href === path || (href === '/work' && path.indexOf('/work/') === 0) || (href === '/community/achievements' && path.indexOf('/community/') === 0);
+        if (matches) {
+          link.classList.remove('text-[#A1A1A1]');
+          link.classList.add('text-[#FAFAFA]', 'font-semibold');
+          link.setAttribute('aria-current', 'page');
+        }
+      });
+      var nav = document.getElementById('site-nav');
+      if (nav) {
+        var onScroll = function () {
+          nav.classList.toggle('bg-[#0A0A0A]/95', window.scrollY > 16);
+          nav.classList.toggle('border-white/15', window.scrollY > 16);
+        };
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+      }
+    })();
+  </script>
+</nav>

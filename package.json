@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "[![GitHub](https://img.shields.io/badge/GitHub-Demon--Die-181717?style=for-the-badge&logo=github)](https://github.com/Omnikon-Org) [![Discord](https://img.shields.io/badge/Discord-Join%20Us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/yWtjK2Tb8T) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](https://github.com/Omnikon-Org/Website?tab=MIT-1-ov-file)",
   "scripts": {
-    "dev": "node generate-env.js && vite",
-    "build": "node generate-env.js && vite build",
+    "dev": "node generate-env.js && node scripts/generate-seo.js && vite",
+    "build": "node generate-env.js && node scripts/generate-seo.js && vite build",
     "preview": "vite preview"
   },
   "repository": {
@@ -27,9 +27,5 @@
     "postcss": "^8.5.26",
     "tailwindcss": "^3.4.19",
     "vite": "^8.0.16"
-  },
-  "dependencies": {
-    "gsap": "^3.15.0",
-    "motion": "^12.42.2"
   }
 }

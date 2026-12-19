@@ -1,0 +1,160 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<link rel="icon" type="image/svg+xml" href="/omnikon-logo.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/favicon_io/apple-touch-icon.png?v=1">
+<link rel="manifest" href="/favicon_io/site.webmanifest?v=1">
+<link rel="stylesheet" href="../assets/tailwind.css">
+<script type="module" src="../assets/tailwind-theme.js"></script>
+<link rel="stylesheet" href="../assets/common-styles.css">
+<title>Work &amp; Case Studies | Omnikon</title>
+<meta name="theme-color" content="#0A0A0A">
+<meta name="description" content="Explore selected case studies, web applications, AI tools, and open-source software engineered by Omnikon.">
+<link rel="canonical" href="https://www.omnikonhub.com/work">
+<meta property="og:title" content="Work &amp; Case Studies | Omnikon">
+<meta property="og:description" content="Selected case studies, web applications, AI tools, and open-source software engineered by Omnikon.">
+<meta property="og:url" content="https://www.omnikonhub.com/work">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.omnikonhub.com/og/projects.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Omnikon Selected Work">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.omnikonhub.com/og/projects.png">
+</head>
+<body class="bg-[#0A0A0A] text-[#FAFAFA] antialiased min-h-screen flex flex-col">
+<!-- @partial:nav -->
+
+<main id="main-content" class="flex-grow w-full max-w-container-max mx-auto px-4 sm:px-gutter pt-28 pb-20 space-y-14">
+ <nav class="text-sm text-[#A1A1A1]" aria-label="breadcrumb">
+    <a href="/" class="hover:text-[#FAFAFA]">Home</a> &gt; <span class="text-[#FAFAFA]">Work</span>
+ </nav>
+
+ <header class="border-b border-white/[0.08] pb-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
+    <div class="space-y-3 max-w-2xl">
+      <h1 class="text-4xl sm:text-5xl font-bold tracking-tight">Selected Work &amp; Products</h1>
+      <p class="text-base text-[#A1A1A1] leading-relaxed">
+        Software products, developer tools, and open-source systems built by Omnikon.
+      </p>
+    </div>
+    <div class="flex flex-wrap gap-2" role="group" aria-label="Filter projects by category">
+      <button type="button" data-filter="All" class="filter-btn px-3.5 py-2 rounded-md text-xs font-label-mono bg-[#DC2626] text-white cursor-pointer">All</button>
+      <button type="button" data-filter="Open Source" class="filter-btn px-3.5 py-2 rounded-md text-xs font-label-mono bg-[#141414] border border-white/10 text-[#A1A1A1] hover:text-[#FAFAFA] cursor-pointer">Open Source</button>
+      <button type="button" data-filter="Client-ready product" class="filter-btn px-3.5 py-2 rounded-md text-xs font-label-mono bg-[#141414] border border-white/10 text-[#A1A1A1] hover:text-[#FAFAFA] cursor-pointer">Client-ready product</button>
+      <button type="button" data-filter="Tool" class="filter-btn px-3.5 py-2 rounded-md text-xs font-label-mono bg-[#141414] border border-white/10 text-[#A1A1A1] hover:text-[#FAFAFA] cursor-pointer">Tool</button>
+    </div>
+ </header>
+
+ <section aria-label="Featured Case Studies" class="space-y-6">
+    <h2 class="text-xl font-bold tracking-tight">Featured Case Studies</h2>
+    <div id="case-studies-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- IssueSwipe first card (static SSR fallback + hydrated by module) -->
+      <article class="p-6 rounded-xl bg-[#111111] border border-white/[0.08] hover:border-white/20 transition-colors flex flex-col justify-between gap-5">
+        <div class="space-y-4">
+          <div class="flex items-center justify-between gap-3">
+            <img src="/LogoIssueSwipeLight.png" alt="IssueSwipe Logo" width="40" height="40" class="w-10 h-10 object-contain rounded">
+            <span class="px-2.5 py-1 text-[11px] font-label-mono rounded bg-white/5 border border-white/10 text-[#A1A1A1]">Open Source</span>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold text-[#FAFAFA]">IssueSwipe</h3>
+            <p class="text-sm text-[#A1A1A1] mt-1.5 leading-relaxed">Swipe-based open-source issue discovery built for fast contributor onboarding.</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center gap-3 pt-4 border-t border-white/[0.06] text-xs font-label-mono">
+          <a href="/work/issueswipe" class="text-[#DC2626] hover:underline font-semibold">Case Study &rarr;</a>
+          <a href="https://issues-swipe-eta.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-[#A1A1A1] hover:text-[#FAFAFA]">Live Demo</a>
+          <a href="https://github.com/Omnikon-Org/IssuesSwipe" target="_blank" rel="noopener noreferrer" class="text-[#A1A1A1] hover:text-[#FAFAFA]">Repo</a>
+        </div>
+      </article>
+    </div>
+ </section>
+
+ <section aria-label="All Repositories" class="space-y-6">
+    <div class="flex items-center justify-between">
+      <h2 class="text-xl font-bold tracking-tight">Open-Source Repositories</h2>
+      <a href="https://github.com/orgs/Omnikon-Org/repositories" target="_blank" rel="noopener noreferrer" class="text-xs font-label-mono text-[#DC2626] hover:underline">View all on GitHub &rarr;</a>
+    </div>
+    <div id="repos-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+ </section>
+</main>
+
+<script type="module">
+ import { FEATURED_CASE_STUDIES } from '../src/data/projects.js';
+ import githubSummary from '../github_summary.json';
+
+ const caseGrid = document.getElementById('case-studies-grid');
+ const reposGrid = document.getElementById('repos-grid');
+ const excluded = new Set(['website', 'certifier', 'hackboard', 'auris']);
+
+ function renderCaseStudies(filterTag) {
+    const items = FEATURED_CASE_STUDIES.filter(
+      (p) => filterTag === 'All' || p.tags.includes(filterTag)
+    );
+    if (!items.length) {
+      caseGrid.innerHTML = '<p class="text-sm text-[#A1A1A1] col-span-full">No featured case studies match this filter.</p>';
+      return;
+    }
+    caseGrid.innerHTML = items
+      .map(
+        (p) => `
+      <article class="p-6 rounded-xl bg-[#111111] border border-white/[0.08] hover:border-white/20 transition-colors flex flex-col justify-between gap-5">
+        <div class="space-y-4">
+          <div class="flex items-center justify-between gap-3">
+            ${p.logo ? `<img src="${p.logo}" alt="${p.name} Logo" width="40" height="40" loading="lazy" class="w-10 h-10 object-contain rounded">` : `<div class="w-10 h-10 rounded bg-[#141414] border border-white/10 flex items-center justify-center font-label-mono text-sm font-bold text-[#DC2626]">${p.name.slice(0, 2).toUpperCase()}</div>`}
+            <div class="flex flex-wrap gap-1.5">
+              ${p.tags.map((t) => `<span class="px-2 py-0.5 text-[11px] font-label-mono rounded bg-white/5 border border-white/10 text-[#A1A1A1]">${t}</span>`).join('')}
+            </div>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold text-[#FAFAFA]">${p.name}</h3>
+            <p class="text-sm text-[#A1A1A1] mt-1.5 leading-relaxed">${p.tagline}</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center gap-4 pt-4 border-t border-white/[0.06] text-xs font-label-mono">
+          <a href="/work/${p.slug}" class="text-[#DC2626] hover:underline font-semibold">Case Study &rarr;</a>
+          ${p.liveUrl ? `<a href="${p.liveUrl}" target="_blank" rel="noopener noreferrer" class="text-[#A1A1A1] hover:text-[#FAFAFA]">Live Demo</a>` : ''}
+          <a href="${p.repoUrl}" target="_blank" rel="noopener noreferrer" class="text-[#A1A1A1] hover:text-[#FAFAFA]">Repo</a>
+        </div>
+      </article>`
+      )
+      .join('');
+ }
+
+ function renderRepos() {
+    const repos = (githubSummary?.repos || []).filter((r) => !excluded.has(r.name.toLowerCase()));
+    if (!repos.length) {
+      reposGrid.innerHTML = '<p class="text-sm text-[#A1A1A1]">Repositories are temporarily unavailable.</p>';
+      return;
+    }
+    reposGrid.innerHTML = repos
+      .map(
+        (repo) => `
+      <a href="${repo.html_url}" target="_blank" rel="noopener noreferrer" class="p-5 rounded-xl bg-[#111111] border border-white/[0.08] hover:border-white/20 transition-colors flex flex-col justify-between gap-3">
+        <div>
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="font-label-mono text-sm font-bold text-[#FAFAFA]">${repo.name}</h3>
+            ${repo.language ? `<span class="text-[11px] font-label-mono text-[#A1A1A1]">${repo.language}</span>` : ''}
+          </div>
+          <p class="text-xs text-[#A1A1A1] mt-1.5 leading-relaxed">${repo.description || 'Open-source repository by Omnikon.'}</p>
+        </div>
+      </a>`
+      )
+      .join('');
+ }
+
+ document.querySelectorAll('.filter-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach((b) => {
+        b.className = 'filter-btn px-3.5 py-2 rounded-md text-xs font-label-mono bg-[#141414] border border-white/10 text-[#A1A1A1] hover:text-[#FAFAFA] cursor-pointer';
+      });
+      btn.className = 'filter-btn px-3.5 py-2 rounded-md text-xs font-label-mono bg-[#DC2626] text-white cursor-pointer';
+      renderCaseStudies(btn.getAttribute('data-filter'));
+    });
+ });
+
+ renderCaseStudies('All');
+ renderRepos();
+</script>
+
+<!-- @partial:footer -->
+</body></html>
